@@ -44,6 +44,9 @@ apps:
       - home
       - network
       - removable-media
+    environment:
+      XDG_CONFIG_HOME: $SNAP_USER_DATA/.config
+      XDG_DATA_HOME: $SNAP_USER_DATA/.local/share
 
 parts:
   python-runtime:
