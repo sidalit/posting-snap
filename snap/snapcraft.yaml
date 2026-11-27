@@ -23,7 +23,7 @@ description: |
 license: Apache-2.0
 grade: stable
 confinement: strict
-website: https://github.com/darrenburns/posting
+website: https://posting.sh/
 source-code:
   - https://github.com/darrenburns/posting
   - https://github.com/sidalit/posting-snap
