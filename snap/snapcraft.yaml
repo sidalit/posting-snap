@@ -5,21 +5,20 @@ title: Posting
 icon: snap/gui/posting.png
 summary: Interactive terminal HTTP/API client with collections and environments
 description: |
-  Posting is an HTTP client that runs in your terminal. Requests are saved
-  as YAML files in collections, and environments hold your variables.
+  Posting is an HTTP client that runs in your terminal. Requests are saved as
+  YAML files in collections, and environments hold your variables.
 
-  **Examples**
+  **Getting started**
+
+  Open a collection, add an environment or import an OpenAPI file:
 
      posting --collection ~/my-api
      posting --collection ~/my-api --env ~/my-api/dev.env
      posting import ./openapi.yaml --output ~/my-api
 
-  **File access**
+  **Access**
 
-  Posting can use collections in your home directory. To also use USB drives
-  and other removable media (/media, /mnt), run:
-
-     sudo snap connect posting:removable-media
+  Posting can use collections in your home directory.
 license: Apache-2.0
 grade: stable
 confinement: strict
